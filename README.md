@@ -37,8 +37,8 @@ pip install openai numpy python-dotenv
 Create a `.env` file in the root directory:
 ```env
 EMBEDDING_API_KEY=your_api_key_here
-OPENAI_BASE_URL=https://openai.com
-MODEL_NAME=text-embedding-3-small
+OPENAI_BASE_URL=your_api_url
+MODEL_NAME=your_model_name
 ```
 
 ## Usage
